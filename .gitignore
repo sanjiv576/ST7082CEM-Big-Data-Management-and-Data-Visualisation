@@ -1,0 +1,6 @@
+
+data/*
+output/*
+*.csv
+*.parquet
+spark-env-assignment/*
