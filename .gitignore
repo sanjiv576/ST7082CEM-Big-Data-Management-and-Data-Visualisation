@@ -4,3 +4,7 @@ output/*
 *.csv
 *.parquet
 spark-env-assignment/*
+
+*.jpg
+*.png
+*.jpeg
